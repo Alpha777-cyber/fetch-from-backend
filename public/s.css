@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    margin-top: 0;
+    background-color: blanchedalmond;
+    overflow-x: hidden;
+}
+
+.body{
+    box-sizing: border-box;
+    padding: 5%;
+    display: flex;
+    gap:10%;
+    
+}
+
+.navbar{
+    display: block;
+    margin: 0;
+    position: sticky;
+    background-color: black;
+    width: 100%;
+    padding: 2%;
+    
+    text-align: center;
+}
+h1{
+    color: aqua;
+    font-size: x-large;
+}
+
+h2{
+    font-size: 1.5rem;
+    padding-left:3%;
+}
+
+.doIt{
+   border:1px solid black;
+   width: 40%;
+   align-content: center;
+   padding: 2%;
+   overflow: hidden;
+   background-color: aliceblue;
+   
+}
+
+input{
+    display: block;
+    margin: 10px;
+    height: 25px;
+    padding: 5px;
+    width: 75%;
+}
+
+.doIt button{
+    display: block;
+    margin-bottom: 30px;
+    height: 25px;
+    padding: 5px;
+    margin-left: 2%;
+    width: 77%;
+}
+ul{
+    padding-top: 2%;
+}
+
+
+
+ul li{
+    list-style-type:none;
+    padding-left: 10%;
+    padding-bottom: 1%;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.users button{
+    margin-top: 3%;
+    margin-bottom: 2%;
+    height: 5%;
+    width: 50%;
+}
+
+.users{
+   border:1px solid black;
+   overflow: hidden;
+   background-color: aliceblue;
+   width: 40%;
+   padding: 3%;
+   
+}
+
+@media (max-width:700px) {
+    html,body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .body{
+        flex-direction: column;
+        gap: 40px;
+        margin: 1%;
+    }
+    .doIt h2{
+        padding-left: 0.2%;
+    }
+    .doIt{
+        width: 90%;
+        align-content: center;    
+    }
+    .users{
+        width: 88%;
+        padding: 3%;
+    }
+    .doIt button{
+        margin-left: 3%;
+    }
+    .navbar{
+        padding: 3%;
+        padding-right: 8%;
+    }
+}
